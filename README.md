@@ -82,6 +82,14 @@ git clone https://github.com/abgh255255/worksheet-designer.git "$env:USERPROFILE
 git clone https://github.com/abgh255255/worksheet-designer.git .agents/skills/worksheet-designer
 ```
 
+### Use in Web AI (ChatGPT, Gemini, Claude Web — No CLI Required)
+
+Not using an agent CLI or IDE? Teachers can still use **`worksheet-designer`** directly inside any web chat in **2 quick steps**:
+
+1. Copy the contents of [`SKILL.md`](./SKILL.md) (and optionally [`assets/base-worksheet.css`](./assets/base-worksheet.css)) into a new ChatGPT, Gemini, or Claude conversation, and append:
+   > *"Read these worksheet design instructions carefully. When you are ready, reply only: **Ready! Send your topic or worksheet content.** Do not generate any HTML yet."*
+2. Once the AI confirms, send your topic or raw exercises. It will first recommend **2–3 styles and layouts**, then output a standalone HTML file you can open in Chrome/Edge and press **`Ctrl+P` → Save as PDF** (with *Background graphics* enabled).
+
 ### Optional Python Dependencies (for PNG Preview & Ink Audit)
 PDF rendering uses your locally installed **Google Chrome** or **Microsoft Edge** (zero heavy browser download needed). For PNG preview generation and print ink auditing:
 ```bash
@@ -105,15 +113,20 @@ Once installed, simply ask your AI agent naturally in **English** or **Persian**
 
 ---
 
-## CLI Validation & PDF Pipeline
+## CLI Tools: Puzzles, Validation & PDF Pipeline
 
-Run the included scripts directly on any generated HTML worksheet:
+Run the included scripts directly:
 
 ```bash
-# 1. Static print, accessibility & pedagogical lint
+# 1. Deterministic Word Search, Crossword & Analog Clock SVG generator (zero dependencies!)
+python scripts/generate_puzzle.py wordsearch --words "apple,banana,cherry,grape,mango,orange" --size 10 --seed 42
+python scripts/generate_puzzle.py crossword --pairs "SUNNY:Bright with sunshine|RAINY:Wet weather|CLOUDY:Full of clouds|WINDY:Strong moving air|SNOWY:Winter flakes" --seed 7
+python scripts/generate_puzzle.py clocks --times "07:00,08:30,09:15,11:45,03:20,06:05" --all-numbers
+
+# 2. Static print, accessibility & pedagogical lint
 python scripts/validate_worksheet.py examples/demo-present-simple-vs-continuous.html
 
-# 2. Render vector PDF + high-DPI PNG previews + print QA JSON report
+# 3. Render vector PDF + high-DPI PNG previews + print QA JSON report
 python scripts/render_worksheet.py examples/demo-present-simple-vs-continuous.html
 ```
 
@@ -137,6 +150,7 @@ worksheet-designer/
 │   ├── base-worksheet.css                 # Full multi-theme, ink-saver & RTL/LTR print CSS system
 │   └── icons.svg                          # 16 minimalist SVG pedagogical micro-icons
 ├── scripts/
+│   ├── generate_puzzle.py                 # Deterministic Wordsearch, Crossword & Clock SVG builder
 │   ├── validate_worksheet.py              # Automated HTML/CSS print & UX linter
 │   └── render_worksheet.py                # Headless Chrome/Edge vector PDF + PNG QA auditor
 ├── examples/

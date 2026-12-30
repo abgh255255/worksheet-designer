@@ -25,6 +25,7 @@ Load only what the current step needs:
 - **Print Engineering, Accessibility & Persian/RTL Rules**: `references/print-and-accessibility.md` — Read during Phase 4 when tuning margins, kids' handwriting lines, photocopy survival, dyslexia spacing, or bilingual RTL layouts.
 - **Design System Assets**: `assets/base-worksheet.css` (all 8 themes, ink-saver modifier, age presets, 16 components) and `assets/icons.svg` (16 pedagogical micro-icons).
 - **Automation & QA Scripts**:
+  - `scripts/generate_puzzle.py` — Zero-dependency deterministic generator for exact **Word Search** grids, intersecting **Crossword** grids + clues, and geometrically accurate **Analog Clock SVGs** (student + answer key HTML).
   - `scripts/validate_worksheet.py` — Lints HTML/CSS for print safety, accessibility, model examples, and answer-key page breaks.
   - `scripts/render_worksheet.py` — Renders standalone HTML to vector PDF (headless Chrome/Edge) + high-DPI PNG page previews + automated ink/margin/overflow audit.
 
@@ -91,6 +92,7 @@ Technical non-negotiables (verify against `references/print-and-accessibility.md
 - Never use `text-align: justify` or ALL-CAPS body text. Keep reading measures `<= 70ch`.
 - For bilingual Persian+English text, wrap inline English terms inside Persian sentences in `<bdi dir="ltr">...</bdi>` and use proper Persian half-spaces (`می‌شود`, `کتاب‌ها`).
 - Include crisp **inline SVG illustrations or diagrams** (e.g., tense timelines, clock faces, schematic rooms, chart graphics, simple custom vector icons) whenever visual anchors improve comprehension—never use broken external image links or cheesy clipart.
+- **Deterministic Puzzles & Clocks**: Whenever a worksheet includes a **Word Search**, **Crossword**, or **Telling-Time Analog Clocks**, ALWAYS generate the grid/SVGs with `scripts/generate_puzzle.py` (using a fixed `--seed`) instead of hand-typing letter matrices or hand-calculating clock angles. Embed its `student_html` in the worksheet body and its `answer_html` in `.ws-answer-key`.
 
 ---
 

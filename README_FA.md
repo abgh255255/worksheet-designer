@@ -78,6 +78,14 @@ git clone https://github.com/abgh255255/worksheet-designer.git ~/.gemini/config/
 git clone https://github.com/abgh255255/worksheet-designer.git .agents/skills/worksheet-designer
 ```
 
+### استفاده در هوش مصنوعی‌های تحت وب (ChatGPT / Gemini / Claude Web — بدون نیاز به CLI)
+
+اگر معلم هستید و از محیط‌های برنامه‌نویسی (Antigravity / CLI) استفاده نمی‌کنید، در **۲ قدم ساده** می‌توانید از این اسکیل در چت معمولی وب استفاده کنید:
+
+1. محتوای فایل [`SKILL.md`](./SKILL.md) (و در صورت تمایل [`assets/base-worksheet.css`](./assets/base-worksheet.css)) را کپی کرده و در یک گفتگوی جدید ChatGPT، Gemini یا Claude قرار دهید و در انتهای آن بنویسید:
+   > «این دستورالعمل طراحی کاربرگ را با دقت بخوان. اگر آماده هستی، فقط پاسخ بده: **آماده‌ام! موضوع یا محتوای کاربرگت را بفرست.** هنوز هیچ کدی تولید نکن.»
+2. پس از تأیید هوش مصنوعی، موضوع یا تمرین‌های خودتان را بفرستید؛ ابتدا **۲ تا ۳ سبک و الگوی پیشنهادی** به شما می‌دهد و سپس یک فایل HTML آماده می‌سازد که کافی است آن را در مرورگر باز کرده و با **`Ctrl+P` ← Save as PDF** (با فعال کردن گزینه *Background graphics*) ذخیره یا چاپ کنید.
+
 ### نصب پکیج‌های اختیاری پایتون (برای پیش‌نمایش PNG و سنجش درصد جوهر)
 ساخت PDF به‌صورت خودکار با **Google Chrome** یا **Microsoft Edge** نصب‌شده روی سیستم انجام می‌شود (نیازی به دانلود مرورگر اضافه نیست). برای تولید پیش‌نمایش PNG و گزارش کیفی چاپ:
 ```bash
@@ -101,13 +109,18 @@ pip install -r requirements.txt
 
 ---
 
-## اجرای مستقیم ابزارهای اعتبارسنجی و تولید PDF
+## اجرای مستقیم ابزارهای پازل‌ساز، اعتبارسنجی و تولید PDF
 
 ```bash
-# ۱. بررسی خودکار استانداردهای چاپ، دسترسی‌پذیری و ساختار آموزشی
+# ۱. تولید دقیق و بدون خطای جدول کلمات (Word Search)، جدول متقاطع (Crossword) و ساعت‌های SVG (بدون نیاز به نصب هیچ پکیجی!)
+python scripts/generate_puzzle.py wordsearch --words "apple,banana,cherry,grape,mango,orange" --size 10 --seed 42
+python scripts/generate_puzzle.py crossword --pairs "SUNNY:Bright with sunshine|RAINY:Wet weather|CLOUDY:Full of clouds|WINDY:Strong moving air|SNOWY:Winter flakes" --seed 7
+python scripts/generate_puzzle.py clocks --times "07:00,08:30,09:15,11:45,03:20,06:05" --all-numbers
+
+# ۲. بررسی خودکار استانداردهای چاپ، دسترسی‌پذیری و ساختار آموزشی
 python scripts/validate_worksheet.py examples/demo-present-simple-vs-continuous.html
 
-# ۲. تبدیل به PDF برداری A4 + گرفتن پیش‌نمایش PNG از هر صفحه + گزارش درصد جوهر و حاشیه
+# ۳. تبدیل به PDF برداری A4 + گرفتن پیش‌نمایش PNG از هر صفحه + گزارش درصد جوهر و حاشیه
 python scripts/render_worksheet.py examples/demo-present-simple-vs-continuous.html
 ```
 
@@ -131,6 +144,7 @@ worksheet-designer/
 │   ├── base-worksheet.css                 # سیستم CSS کامل هر ۸ سبک + حالت اقتصادی و RTL/LTR
 │   └── icons.svg                          # ۱۶ آیکون برداری آموزشی SVG
 ├── scripts/
+│   ├── generate_puzzle.py                 # تولیدکننده دقیق جدول Wordsearch، Crossword و ساعت SVG
 │   ├── validate_worksheet.py              # لینتر خودکار کیفیت چاپ و ساختار کاربرگ
 │   └── render_worksheet.py                # رندر PDF برداری با Chrome/Edge + ممیزی PNG و جوهر
 ├── examples/

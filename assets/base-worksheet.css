@@ -1045,3 +1045,143 @@ html, body {
   font-size: 10pt;
   color: var(--ws-primary);
 }
+
+/* ==========================================================================
+   PUZZLE & VISUAL MODULES (WORDSEARCH, CROSSWORD, ANALOG CLOCKS)
+   ========================================================================== */
+
+.ws-wordsearch-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  break-inside: avoid;
+}
+
+.ws-wordsearch-table {
+  border-collapse: collapse;
+  border: 1.5px solid var(--ws-ink);
+  background: var(--ws-surface);
+}
+
+.ws-ws-cell {
+  width: 7.5mm;
+  height: 7.5mm;
+  border: 0.6pt solid var(--ws-border);
+  text-align: center;
+  vertical-align: middle;
+  font-family: var(--ws-font-mono);
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--ws-ink);
+}
+
+.ws-ws-cell--ans {
+  background: var(--ws-primary-soft);
+  color: var(--ws-primary);
+  outline: 1.2pt solid var(--ws-primary);
+  outline-offset: -1.2pt;
+}
+
+.ws-crossword-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  break-inside: avoid;
+}
+
+.ws-crossword-table {
+  border-collapse: collapse;
+  break-inside: avoid;
+}
+
+.ws-cw-cell {
+  width: 8mm;
+  height: 8mm;
+  position: relative;
+  border: 1pt solid var(--ws-ink);
+  background: var(--ws-surface);
+  text-align: center;
+  vertical-align: middle;
+}
+
+.ws-cw-cell--block {
+  background: transparent;
+  border-color: transparent;
+}
+
+.ws-cw-num {
+  position: absolute;
+  top: 1px;
+  inset-inline-start: 2px;
+  font-size: 5.8pt;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ws-ink-muted);
+}
+
+.ws-cw-letter {
+  font-family: var(--ws-font-mono);
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--ws-primary);
+}
+
+.ws-cw-clues {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 8px 10px;
+  background: var(--ws-surface-alt);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  font-size: 9pt;
+}
+
+.ws-cw-clue-col h4 {
+  margin: 0 0 4px 0;
+  font-family: var(--ws-font-display);
+  font-size: 9.2pt;
+  color: var(--ws-primary);
+}
+
+.ws-cw-clue-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ws-clock-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  break-inside: avoid;
+}
+
+.ws-clock-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  background: var(--ws-surface);
+  break-inside: avoid;
+}
+
+.ws-clock-svg {
+  width: 30mm;
+  height: 30mm;
+  display: block;
+}
+
+.ws-clock-prompt {
+  font-size: 9.5pt;
+  font-weight: 600;
+}
