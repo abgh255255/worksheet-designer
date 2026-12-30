@@ -1,0 +1,29 @@
+{
+  "skill_name": "worksheet-designer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "topic-only-grammar-speaks-a2",
+      "prompt": "یه کاربرگ مدرن و شیک برای موضوع Present Simple vs. Present Continuous سطح A2 نوجوانان طراحی کن. اول سبک و الگو پیشنهاد بده و بعد با سبک پیشنهادی اول، نسخه نهایی 2 صفحه‌ای + صفحه کلید معلم بساز.",
+      "expected_output": "Proposes 2-3 tailored style+layout combinations, then builds a standalone A4 HTML + vector PDF worksheet with formula/timeline anchor, completed model examples, cloze + error correction + partner interview, self-check rubric, and separate-page Teacher Answer Key."
+    },
+    {
+      "id": 2,
+      "name": "user-content-bilingual-school-inksaver",
+      "prompt": "این تمرین‌های زبان پایه نهم (درس 1 - شخصیت و صفات) رو برام تبدیل به یه کاربرگ دوزبانه انگلیسی-فارسی مدرن و مناسب فتوکپی سیاه‌وسفید مدرسه کن. محتوا: 1) لغات: shy, brave, generous, neat, selfish, polite 2) سه جمله جای خالی با این لغات 3) دو سوال مکالمه دو نفره درباره بهترین دوستت.",
+      "expected_output": "Preserves 100% of user's vocabulary and tasks, uses ink-saver-pro (or ink-saver modifier), applies proper RTL Persian helper instructions with <bdi dir='ltr'> isolation and Vazirmatn font, renders clean B&W photocopy-safe PDF (<12% ink coverage) with separate answer key."
+    },
+    {
+      "id": 3,
+      "name": "kids-phonics-playful-pastel",
+      "prompt": "Create a 1-page printable A4 worksheet for 6-year-old Pre-A1 kids learning short 'a' CVC words (cat, hat, bat, map, bag, fan) with tracing 3-line handwriting guides and a picture matching task. Pick the best playful style and generate immediately.",
+      "expected_output": "Uses playful-pastel + data-age='kids-early', 16mm 3-line handwriting guides, crisp inline SVG illustrations (no external broken images), large Lexend/Fredoka typography, fits cleanly on 1 student page + optional teacher key."
+    },
+    {
+      "id": 4,
+      "name": "ielts-reading-magazine-studio",
+      "prompt": "Design a 2-page B2/C1 IELTS-style reading & vocabulary worksheet about 'Remote Work and Urban Micro-Communities' in Contemporary Magazine style, including a 2-column passage with side glossary, T/F/NG questions, collocations match, and discussion prompts.",
+      "expected_output": "Uses magazine-studio theme with editorial reading split, clean side glossary, authentic T/F/NG & collocations tasks, zero overflow onto orphan pages, verified via validate_worksheet.py and render_worksheet.py."
+    }
+  ]
+}

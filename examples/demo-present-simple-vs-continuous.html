@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="nordic-minimal" data-age="teens-adults">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Present Simple vs. Present Continuous — Modern Grammar &amp; Speaking Worksheet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/base-worksheet.css" />
+  <style>
+    /* Compact visual timeline specific to this tense-contrast worksheet */
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 6px;
+    }
+    .timeline-svg {
+      width: 100%;
+      height: 36px;
+      display: block;
+      margin: 4px 0 2px;
+    }
+    .signal-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 4px;
+    }
+    .signal-tag {
+      font-size: 7.8pt;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--ws-primary-soft);
+      color: var(--ws-primary);
+      border: 1px solid var(--ws-primary-border);
+      font-weight: 600;
+    }
+    .signal-tag--now {
+      background: var(--ws-accent-soft);
+      color: var(--ws-accent);
+      border-color: #FCD34D;
+    }
+    .stative-strip {
+      margin-top: 6px;
+      padding: 4px 8px;
+      background: #FFFFFF;
+      border: 1px dashed var(--ws-border-strong);
+      border-radius: 5px;
+      font-size: 8.4pt;
+      color: var(--ws-ink-muted);
+    }
+    .stative-strip strong { color: var(--ws-ink); }
+    .interview-table td:nth-child(1) { width: 46%; }
+    .interview-table td:nth-child(2) { width: 22%; }
+    .interview-table td:nth-child(3) { width: 32%; }
+    .interview-table td { height: 11mm; }
+  </style>
+</head>
+<body>
+
+  <!-- Inline Pedagogical Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="icon-lightbulb" viewBox="0 0 24 24">
+      <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/>
+      <path d="M9 18h6"/><path d="M10 22h4"/>
+    </symbol>
+    <symbol id="icon-pencil" viewBox="0 0 24 24">
+      <path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+    </symbol>
+    <symbol id="icon-speech" viewBox="0 0 24 24">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24">
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+    </symbol>
+    <symbol id="icon-key" viewBox="0 0 24 24">
+      <circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/>
+    </symbol>
+  </svg>
+
+  <main class="ws-sheet">
+
+    <!-- ==================== PAGE 1 ==================== -->
+    <header class="ws-header">
+      <div class="ws-header-main">
+        <div class="ws-badges">
+          <span class="ws-badge">CEFR A2–B1</span>
+          <span class="ws-badge ws-badge--accent">Grammar + Speaking</span>
+          <span class="ws-badge ws-badge--neutral">30–40 min</span>
+        </div>
+        <h1 class="ws-title">Routines vs. Right Now</h1>
+        <p class="ws-subtitle">Mastering <strong>Present Simple</strong> and <strong>Present Continuous</strong> in real conversation</p>
+      </div>
+      <div class="ws-meta-box">
+        <div class="ws-meta-field"><span class="ws-meta-label">Name:</span><span class="ws-meta-line"></span></div>
+        <div class="ws-meta-field"><span class="ws-meta-label">Date:</span><span class="ws-meta-line"></span></div>
+        <div class="ws-meta-field"><span class="ws-meta-label">Class / Score:</span><span class="ws-meta-line"></span></div>
+      </div>
+    </header>
+
+    <!-- Visual Anchor: Dual Tense Contrast + Timelines -->
+    <section class="ws-anchor-box">
+      <h2 class="ws-anchor-title">
+        <svg class="ws-icon"><use href="#icon-lightbulb"/></svg>
+        Quick Grammar Compass — How to Choose
+      </h2>
+      <div class="timeline-row">
+        <div class="ws-compare-card">
+          <h4>Present Simple — Habits &amp; Facts</h4>
+          <svg class="timeline-svg" viewBox="0 0 260 36" aria-label="Repeated habit timeline">
+            <line x1="12" y1="18" x2="248" y2="18" stroke="#94A3B8" stroke-width="1.5"/>
+            <line x1="130" y1="6" x2="130" y2="30" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3 2"/>
+            <circle cx="48" cy="18" r="4.5" fill="#0F766E"/>
+            <circle cx="90" cy="18" r="4.5" fill="#0F766E"/>
+            <circle cx="130" cy="18" r="4.5" fill="#0F766E"/>
+            <circle cx="170" cy="18" r="4.5" fill="#0F766E"/>
+            <circle cx="212" cy="18" r="4.5" fill="#0F766E"/>
+            <text x="130" y="34" text-anchor="middle" font-size="7.5" fill="#64748B" font-family="Inter, sans-serif">NOW (repeats regularly)</text>
+          </svg>
+          <div><strong>Form:</strong> <code>Subject + V1 (-s/-es)</code> · <em>She <strong>drinks</strong> coffee.</em></div>
+          <div class="signal-tags">
+            <span class="signal-tag">usually</span>
+            <span class="signal-tag">every day</span>
+            <span class="signal-tag">never</span>
+            <span class="signal-tag">on Fridays</span>
+          </div>
+        </div>
+        <div class="ws-compare-card">
+          <h4>Present Continuous — Now &amp; Temporary</h4>
+          <svg class="timeline-svg" viewBox="0 0 260 36" aria-label="Action in progress timeline">
+            <line x1="12" y1="18" x2="248" y2="18" stroke="#94A3B8" stroke-width="1.5"/>
+            <path d="M 92 18 Q 102 10 112 18 T 132 18 T 152 18 T 172 18" fill="none" stroke="#B45309" stroke-width="2.5"/>
+            <circle cx="132" cy="18" r="4.5" fill="#B45309"/>
+            <text x="132" y="34" text-anchor="middle" font-size="7.5" fill="#B45309" font-family="Inter, sans-serif" font-weight="600">IN PROGRESS NOW</text>
+          </svg>
+          <div><strong>Form:</strong> <code>am / is / are + V-ing</code> · <em>She <strong>is drinking</strong> tea today.</em></div>
+          <div class="signal-tags">
+            <span class="signal-tag signal-tag--now">right now</span>
+            <span class="signal-tag signal-tag--now">at the moment</span>
+            <span class="signal-tag signal-tag--now">this week</span>
+            <span class="signal-tag signal-tag--now">Look!</span>
+          </div>
+        </div>
+      </div>
+      <div class="stative-strip">
+        <strong>Watch Out — Stative Verbs:</strong> Verbs of feeling, thought, or possession (<em>know, like, want, need, believe, understand, love</em>) usually stay in <strong>Present Simple</strong>, even right now!
+      </div>
+    </section>
+
+    <!-- Part 1: Controlled Diagnostic Choice -->
+    <section class="ws-section">
+      <div class="ws-section-head">
+        <span class="ws-step-num">1</span>
+        <div class="ws-section-title-wrap">
+          <h2 class="ws-section-title">
+            <svg class="ws-icon"><use href="#icon-check"/></svg>
+            Notice the Clue — Circle the Best Form
+          </h2>
+          <p class="ws-instruction">Underline the time clue in each sentence, then circle option <strong>A</strong> or <strong>B</strong>.</p>
+        </div>
+        <span class="ws-points">6 pts</span>
+      </div>
+
+      <div class="ws-example">
+        <span class="ws-example-tag">Example 0</span>
+        <span>Listen! Someone <strong>( A. plays / <u style="text-decoration-thickness:1.5px">B. is playing</u> )</strong> the guitar upstairs.</span>
+      </div>
+
+      <div class="ws-mcq-grid">
+        <div class="ws-mcq-item">
+          <p class="ws-mcq-stem">1. My sister ______ to university by train every morning.</p>
+          <div class="ws-mcq-options">
+            <span class="ws-opt"><span class="ws-bubble">A</span> commutes</span>
+            <span class="ws-opt"><span class="ws-bubble">B</span> is commuting</span>
+          </div>
+        </div>
+        <div class="ws-mcq-item">
+          <p class="ws-mcq-stem">2. Sorry, I can't talk. I ______ dinner for my family.</p>
+          <div class="ws-mcq-options">
+            <span class="ws-opt"><span class="ws-bubble">A</span> cook</span>
+            <span class="ws-opt"><span class="ws-bubble">B</span> am cooking</span>
+          </div>
+        </div>
+        <div class="ws-mcq-item">
+          <p class="ws-mcq-stem">3. Look at Sara's notes—she ______ the grammar rule now!</p>
+          <div class="ws-mcq-options">
+            <span class="ws-opt"><span class="ws-bubble">A</span> understands</span>
+            <span class="ws-opt"><span class="ws-bubble">B</span> is understanding</span>
+          </div>
+        </div>
+        <div class="ws-mcq-item">
+          <p class="ws-mcq-stem">4. Usually he works in Tehran, but this month he ______ in Shiraz.</p>
+          <div class="ws-mcq-options">
+            <span class="ws-opt"><span class="ws-bubble">A</span> stays</span>
+            <span class="ws-opt"><span class="ws-bubble">B</span> is staying</span>
+          </div>
+        </div>
+        <div class="ws-mcq-item">
+          <p class="ws-mcq-stem">5. How often ______ you ______ podcasts in English?</p>
+          <div class="ws-mcq-options">
+            <span class="ws-opt"><span class="ws-bubble">A</span> do / listen to</span>
+            <span class="ws-opt"><span class="ws-bubble">B</span> are / listening to</span>
+          </div>
+        </div>
+        <div class="ws-mcq-item">
+          <p class="ws-mcq-stem">6. Be quiet, please! The baby ______ in the next room.</p>
+          <div class="ws-mcq-options">
+            <span class="ws-opt"><span class="ws-bubble">A</span> sleeps</span>
+            <span class="ws-opt"><span class="ws-bubble">B</span> is sleeping</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Part 2: Contextual Story Cloze -->
+    <section class="ws-section">
+      <div class="ws-section-head">
+        <span class="ws-step-num">2</span>
+        <div class="ws-section-title-wrap">
+          <h2 class="ws-section-title">
+            <svg class="ws-icon"><use href="#icon-book"/></svg>
+            A Day Unlike Any Other — Context Cloze
+          </h2>
+          <p class="ws-instruction">Complete the blog post using the verbs in brackets in either <strong>Present Simple</strong> or <strong>Present Continuous</strong>.</p>
+        </div>
+        <span class="ws-points">8 pts</span>
+      </div>
+
+      <div class="ws-cloze-paragraph">
+        Normally, I <span class="blank blank--sm">wake up</span><span class="cue">(0. wake up)</span> at 7:00 a.m. and
+        <strong>(1)</strong> <span class="blank"></span><span class="cue">(check)</span> my messages before breakfast.
+        My dad usually <strong>(2)</strong> <span class="blank"></span><span class="cue">(drive)</span> me to school,
+        and I <strong>(3)</strong> <span class="blank"></span><span class="cue">(not / have)</span> much free time on weekdays.
+        However, today is completely different! It's snowing heavily, so our school is closed.
+        Right now, I <strong>(4)</strong> <span class="blank"></span><span class="cue">(sit)</span> beside the window
+        with hot chocolate. Outside, my little brother <strong>(5)</strong> <span class="blank"></span><span class="cue">(build)</span>
+        a giant snowman, and our neighbors <strong>(6)</strong> <span class="blank"></span><span class="cue">(clear)</span> the sidewalk.
+        I really <strong>(7)</strong> <span class="blank"></span><span class="cue">(love)</span> snow days because everyone
+        <strong>(8)</strong> <span class="blank"></span><span class="cue">(relax)</span> for once!
+      </div>
+    </section>
+
+    <footer class="ws-footer">
+      <span>Worksheet Designer Studio · Nordic Editorial Minimal</span>
+      <span>Page 1 of 2 (Student Sheet)</span>
+    </footer>
+
+    <!-- ==================== PAGE 2 ==================== -->
+    <div class="ws-page-break"></div>
+
+    <!-- Part 3: Error Correction Audit -->
+    <section class="ws-section">
+      <div class="ws-section-head">
+        <span class="ws-step-num">3</span>
+        <div class="ws-section-title-wrap">
+          <h2 class="ws-section-title">
+            <svg class="ws-icon"><use href="#icon-pencil"/></svg>
+            Be the Editor — Spot &amp; Fix the Mistake
+          </h2>
+          <p class="ws-instruction">Four sentences contain a tense mistake and <strong>one sentence is correct</strong>. Write a tick (✓) or fix the verb.</p>
+        </div>
+        <span class="ws-points">5 pts</span>
+      </div>
+
+      <div class="ws-example">
+        <span class="ws-example-tag">Example 0</span>
+        <span>I <s>am wanting</s> to learn Japanese this year. → <strong>want</strong> (stative verb)</span>
+      </div>
+
+      <table class="ws-table">
+        <thead>
+          <tr>
+            <th style="width:68%;">Sentence</th>
+            <th style="width:32%;">✓ or Corrected Verb</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1. Does your friend working at the new bookstore this summer?</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>2. Water boils at 100 degrees Celsius at sea level.</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>3. Look! That bus doesn't stop—we're going to miss it!</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>4. She is knowing three languages fluently.</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>5. We are usually eating lunch together on Saturdays.</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Part 4: Grammar Meets Conversation (Top-Downloaded Formula!) -->
+    <section class="ws-section">
+      <div class="ws-section-head">
+        <span class="ws-step-num">4</span>
+        <div class="ws-section-title-wrap">
+          <h2 class="ws-section-title">
+            <svg class="ws-icon"><use href="#icon-speech"/></svg>
+            Grammar Meets Conversation — Partner Interview
+          </h2>
+          <p class="ws-instruction">Complete the questions with <strong>do / does / are / is</strong>, then interview a classmate and note their answers.</p>
+        </div>
+        <span class="ws-points">Speaking</span>
+      </div>
+
+      <table class="ws-table interview-table">
+        <thead>
+          <tr>
+            <th>Interview Question</th>
+            <th>Partner's Name</th>
+            <th>Key Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1. What <span class="blank blank--sm"></span> you usually do after school?</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>2. What book or series <span class="blank blank--sm"></span> you enjoying this week?</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>3. <span class="blank blank--sm"></span> you learning any new skill at the moment?</td>
+            <td></td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>4. How often <span class="blank blank--sm"></span> your best friend text you?</td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Part 5: Mini Production -->
+    <section class="ws-section">
+      <div class="ws-section-head">
+        <span class="ws-step-num">5</span>
+        <div class="ws-section-title-wrap">
+          <h2 class="ws-section-title">
+            <svg class="ws-icon"><use href="#icon-pencil"/></svg>
+            My Snapshot — Then &amp; Now
+          </h2>
+          <p class="ws-instruction">Write <strong>3–4 sentences</strong> comparing your normal weekly routine with something special you are doing <em>this week</em>.</p>
+        </div>
+        <span class="ws-points">6 pts</span>
+      </div>
+
+      <div class="ws-writing-lines">
+        <div class="ws-writing-line"></div>
+        <div class="ws-writing-line"></div>
+        <div class="ws-writing-line"></div>
+        <div class="ws-writing-line"></div>
+      </div>
+    </section>
+
+    <!-- Self-Check Rubric + Fast-Finisher Challenge -->
+    <div class="ws-bottom-row">
+      <div class="ws-rubric">
+        <h4>Student Self-Check</h4>
+        <ul class="ws-check-list">
+          <li>I used <strong>-s/-es</strong> for <em>he / she / it</em> in Present Simple.</li>
+          <li>I included <strong>am / is / are + -ing</strong> for actions happening now.</li>
+          <li>I kept stative verbs (<em>know, love, want</em>) in Present Simple.</li>
+        </ul>
+      </div>
+      <div class="ws-challenge">
+        <h4>Fast-Finisher Challenge</h4>
+        <p style="margin:0;">Look around the classroom right now. Write <strong>2 true sentences</strong> and <strong>1 funny false sentence</strong> in Present Continuous. Can your partner spot the lie?</p>
+      </div>
+    </div>
+
+    <footer class="ws-footer">
+      <span>Worksheet Designer Studio · Nordic Editorial Minimal</span>
+      <span>Page 2 of 2 (Student Sheet)</span>
+    </footer>
+
+    <!-- ==================== PAGE 3: TEACHER ANSWER KEY ==================== -->
+    <section class="ws-answer-key">
+      <header class="ws-header">
+        <div class="ws-header-main">
+          <div class="ws-badges">
+            <span class="ws-badge ws-badge--accent">Teacher's Edition</span>
+            <span class="ws-badge ws-badge--neutral">Print Separately</span>
+          </div>
+          <h1 class="ws-title" style="font-size:15pt;">Answer Key &amp; Teaching Notes</h1>
+          <p class="ws-subtitle">Routines vs. Right Now — Present Simple &amp; Present Continuous (A2–B1)</p>
+        </div>
+      </header>
+
+      <div class="ws-key-grid">
+        <div class="ws-key-card">
+          <h3>Part 1 — Notice the Clue (6 pts)</h3>
+          <p style="margin:0; line-height:1.7;">
+            <strong>1. A</strong> commutes (<em>every morning</em>)<br/>
+            <strong>2. B</strong> am cooking (<em>can't talk / now</em>)<br/>
+            <strong>3. A</strong> understands (<em>stative verb</em>)<br/>
+            <strong>4. B</strong> is staying (<em>this month — temporary</em>)<br/>
+            <strong>5. A</strong> do / listen to (<em>How often</em>)<br/>
+            <strong>6. B</strong> is sleeping (<em>Be quiet!</em>)
+          </p>
+        </div>
+
+        <div class="ws-key-card">
+          <h3>Part 2 — Context Cloze (8 pts)</h3>
+          <p style="margin:0; line-height:1.7;">
+            <strong>1.</strong> check &nbsp;·&nbsp; <strong>2.</strong> drives<br/>
+            <strong>3.</strong> don't have (do not have)<br/>
+            <strong>4.</strong> am sitting ('m sitting)<br/>
+            <strong>5.</strong> is building ('s building)<br/>
+            <strong>6.</strong> are clearing ('re clearing)<br/>
+            <strong>7.</strong> love (<em>stative</em>) &nbsp;·&nbsp; <strong>8.</strong> is relaxing ('s relaxing)
+          </p>
+        </div>
+
+        <div class="ws-key-card">
+          <h3>Part 3 — Be the Editor (5 pts)</h3>
+          <p style="margin:0; line-height:1.7;">
+            <strong>1.</strong> <strong>Is</strong> your friend working (not <em>Does</em>)<br/>
+            <strong>2.</strong> <strong>✓</strong> Correct (scientific fact)<br/>
+            <strong>3.</strong> <strong>isn't stopping</strong> (action right now: <em>Look!</em>)<br/>
+            <strong>4.</strong> <strong>knows</strong> (stative verb)<br/>
+            <strong>5.</strong> <strong>usually eat</strong> (regular habit on Saturdays)
+          </p>
+        </div>
+
+        <div class="ws-key-card">
+          <h3>Part 4 &amp; 5 — Speaking &amp; Writing</h3>
+          <p style="margin:0 0 6px 0; line-height:1.6;">
+            <strong>Part 4 Auxiliaries:</strong> 1. <strong>do</strong> · 2. <strong>are</strong> · 3. <strong>Are</strong> · 4. <strong>does</strong>
+          </p>
+          <p style="margin:0; line-height:1.55; color:var(--ws-ink-muted);">
+            <strong>Sample Part 5 Response:</strong> <em>"Usually, I study math and play football after school. However, this week I am preparing for an English presentation, so I am practicing my speaking every evening."</em>
+          </p>
+        </div>
+      </div>
+
+      <div class="ws-anchor-box" style="margin-top:12px;">
+        <h3 class="ws-anchor-title">
+          <svg class="ws-icon"><use href="#icon-key"/></svg>
+          Quick Classroom Tip (Low-Prep Flow)
+        </h3>
+        <p style="margin:0; font-size:9pt;">
+          Spend 4 minutes walking through the two timeline diagrams at the top before students start Part 1. Have pairs compare Part 2 answers aloud before moving to Page 2. For mixed-ability rooms, let early finishers run the Fast-Finisher "2 Truths &amp; 1 Lie" game in trios while others finish Part 5.
+        </p>
+      </div>
+
+      <footer class="ws-footer">
+        <span>Worksheet Designer Studio · Teacher Answer Key</span>
+        <span>Page 3 of 3</span>
+      </footer>
+    </section>
+
+  </main>
+</body>
+</html>

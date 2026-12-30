@@ -1,0 +1,1047 @@
+/* ==========================================================================
+   WORKSHEET DESIGNER — UNIVERSAL PRINT & SCREEN DESIGN SYSTEM (v1.0)
+   8 Curated Styles | Ink-Saver Mode | LTR & RTL Logical Properties | A4/Letter
+   ========================================================================== */
+
+@page {
+  size: A4 portrait;
+  margin: 13mm 14mm 14mm 14mm;
+}
+
+:root {
+  /* Default Theme: nordic-minimal */
+  --ws-primary: #0F766E;
+  --ws-primary-soft: #F0FDFA;
+  --ws-primary-border: #99F6E4;
+  --ws-accent: #D97706;
+  --ws-accent-soft: #FFFBEB;
+  --ws-ink: #1E293B;
+  --ws-ink-muted: #475569;
+  --ws-ink-subtle: #64748B;
+  --ws-surface: #FFFFFF;
+  --ws-surface-alt: #F8FAFC;
+  --ws-border: #CBD5E1;
+  --ws-border-strong: #94A3B8;
+  --ws-line-color: #475569;
+  --ws-midline-color: #9CA3AF;
+
+  /* Typography */
+  --ws-font-display: 'Plus Jakarta Sans', 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  --ws-font-body: 'Inter', 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  --ws-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Sizing (Print pt + mm) */
+  --ws-size-title: 19pt;
+  --ws-size-h2: 11.5pt;
+  --ws-size-body: 10pt;
+  --ws-size-small: 8.5pt;
+  --ws-leading-body: 1.48;
+  --ws-line-height-mm: 8.8mm;
+  --ws-radius-sm: 4px;
+  --ws-radius-md: 8px;
+  --ws-radius-lg: 12px;
+  --ws-radius-pill: 999px;
+}
+
+/* ==========================================================================
+   8 CURATED VISUAL THEMES (via <html data-theme="...">)
+   ========================================================================== */
+
+[data-theme="nordic-minimal"] {
+  --ws-primary: #0F766E;
+  --ws-primary-soft: #F0FDFA;
+  --ws-primary-border: #99F6E4;
+  --ws-accent: #B45309;
+  --ws-accent-soft: #FFFBEB;
+  --ws-ink: #1E293B;
+  --ws-ink-muted: #475569;
+  --ws-surface-alt: #F8FAFC;
+  --ws-font-display: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+  --ws-font-body: 'Inter', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="modern-boho"] {
+  --ws-primary: #B8523A;
+  --ws-primary-soft: #FDF5F2;
+  --ws-primary-border: #F2C9BE;
+  --ws-accent: #4E6E5D;
+  --ws-accent-soft: #F3F7F4;
+  --ws-ink: #2C2420;
+  --ws-ink-muted: #5C4F47;
+  --ws-surface-alt: #FAF6F1;
+  --ws-border: #E5D9CE;
+  --ws-radius-md: 11px;
+  --ws-radius-lg: 16px;
+  --ws-font-display: 'Outfit', 'Vazirmatn', sans-serif;
+  --ws-font-body: 'Nunito', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="magazine-studio"] {
+  --ws-primary: #312E81;
+  --ws-primary-soft: #EEF2FF;
+  --ws-primary-border: #C7D2FE;
+  --ws-accent: #BE123C;
+  --ws-accent-soft: #FFF1F2;
+  --ws-ink: #18181B;
+  --ws-ink-muted: #52525B;
+  --ws-surface-alt: #FAFAFA;
+  --ws-border: #D4D4D8;
+  --ws-radius-sm: 2px;
+  --ws-radius-md: 4px;
+  --ws-radius-lg: 6px;
+  --ws-font-display: 'Fraunces', 'Playfair Display', 'Vazirmatn', Georgia, serif;
+  --ws-font-body: 'Inter', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="playful-pastel"] {
+  --ws-primary: #2563EB;
+  --ws-primary-soft: #EFF6FF;
+  --ws-primary-border: #BFDBFE;
+  --ws-accent: #D97706;
+  --ws-accent-soft: #FEF3C7;
+  --ws-ink: #1E3A5F;
+  --ws-ink-muted: #475569;
+  --ws-surface-alt: #F8FAFF;
+  --ws-border: #CBD5E1;
+  --ws-radius-sm: 8px;
+  --ws-radius-md: 12px;
+  --ws-radius-lg: 18px;
+  --ws-font-display: 'Fredoka', 'Nunito', 'Vazirmatn', sans-serif;
+  --ws-font-body: 'Lexend', 'Nunito', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="gamified-quest"] {
+  --ws-primary: #6D28D9;
+  --ws-primary-soft: #F5F3FF;
+  --ws-primary-border: #DDD6FE;
+  --ws-accent: #047857;
+  --ws-accent-soft: #ECFDF5;
+  --ws-ink: #1E1B4B;
+  --ws-ink-muted: #4C1D95;
+  --ws-surface-alt: #FAF9FF;
+  --ws-border: #C4B5FD;
+  --ws-radius-md: 10px;
+  --ws-radius-lg: 14px;
+  --ws-font-display: 'Space Grotesk', 'Vazirmatn', sans-serif;
+  --ws-font-body: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="montessori-botanical"] {
+  --ws-primary: #2F5D50;
+  --ws-primary-soft: #F2F7F5;
+  --ws-primary-border: #C6DCD4;
+  --ws-accent: #9A6728;
+  --ws-accent-soft: #FBF6EC;
+  --ws-ink: #262B27;
+  --ws-ink-muted: #525B54;
+  --ws-surface-alt: #F7F5EE;
+  --ws-border: #D6D3C7;
+  --ws-radius-md: 8px;
+  --ws-radius-lg: 12px;
+  --ws-font-display: 'DM Sans', 'Vazirmatn', sans-serif;
+  --ws-font-body: 'Atkinson Hyperlegible', 'Lexend', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="academic-exam"] {
+  --ws-primary: #1E3A8A;
+  --ws-primary-soft: #F1F5F9;
+  --ws-primary-border: #CBD5E1;
+  --ws-accent: #334155;
+  --ws-accent-soft: #F8FAFC;
+  --ws-ink: #0F172A;
+  --ws-ink-muted: #334155;
+  --ws-surface-alt: #F8FAFC;
+  --ws-border: #94A3B8;
+  --ws-radius-sm: 2px;
+  --ws-radius-md: 4px;
+  --ws-radius-lg: 6px;
+  --ws-font-display: 'Source Serif 4', 'Vazirmatn', Georgia, serif;
+  --ws-font-body: 'Inter', 'Vazirmatn', sans-serif;
+}
+
+[data-theme="ink-saver-pro"] {
+  --ws-primary: #1F2937;
+  --ws-primary-soft: #FFFFFF;
+  --ws-primary-border: #4B5563;
+  --ws-accent: #374151;
+  --ws-accent-soft: #F9FAFB;
+  --ws-ink: #111827;
+  --ws-ink-muted: #374151;
+  --ws-surface-alt: #FFFFFF;
+  --ws-border: #6B7280;
+  --ws-border-strong: #374151;
+  --ws-radius-md: 6px;
+  --ws-font-display: 'Plus Jakarta Sans', 'Vazirmatn', sans-serif;
+  --ws-font-body: 'Atkinson Hyperlegible', 'Inter', 'Vazirmatn', sans-serif;
+}
+
+/* Ink-Saver Print Modifier (works on ANY theme!) */
+[data-print="ink-saver"] {
+  --ws-primary: #1F2937;
+  --ws-primary-soft: #FFFFFF;
+  --ws-primary-border: #4B5563;
+  --ws-accent: #374151;
+  --ws-accent-soft: #F9FAFB;
+  --ws-surface-alt: #FFFFFF;
+  --ws-border: #6B7280;
+}
+
+/* Age-Calibrated Ergonomic Presets */
+[data-age="kids-early"] {
+  --ws-size-title: 21pt;
+  --ws-size-h2: 13pt;
+  --ws-size-body: 13pt;
+  --ws-leading-body: 1.6;
+  --ws-line-height-mm: 16mm;
+}
+
+[data-age="kids-primary"] {
+  --ws-size-title: 20pt;
+  --ws-size-h2: 12.5pt;
+  --ws-size-body: 11.5pt;
+  --ws-leading-body: 1.55;
+  --ws-line-height-mm: 11.5mm;
+}
+
+[data-age="teens-adults"] {
+  --ws-size-title: 18.5pt;
+  --ws-size-h2: 11.5pt;
+  --ws-size-body: 10pt;
+  --ws-leading-body: 1.48;
+  --ws-line-height-mm: 8.8mm;
+}
+
+/* ==========================================================================
+   BASE RESET & PRINT PRECISION
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #E2E8F0;
+  color: var(--ws-ink);
+  font-family: var(--ws-font-body);
+  font-size: var(--ws-size-body);
+  line-height: var(--ws-leading-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Screen Preview Paper Canvas */
+.ws-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 10mm auto;
+  padding: 13mm 14mm 14mm 14mm;
+  background: var(--ws-surface);
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.14);
+  position: relative;
+}
+
+@media print {
+  html, body {
+    background: #FFFFFF !important;
+  }
+  .ws-sheet {
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
+
+.ws-page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* Bilingual Persian/Arabic RTL Helper */
+.fa-text, [lang="fa"] {
+  font-family: 'Vazirmatn', var(--ws-font-body);
+  line-height: 1.65;
+}
+
+.ws-bilingual-note {
+  margin-top: 4px;
+  padding: 5px 9px;
+  background: var(--ws-surface-alt);
+  border-inline-start: 2.5px solid var(--ws-accent);
+  border-radius: var(--ws-radius-sm);
+  font-size: 8.8pt;
+  color: var(--ws-ink-muted);
+}
+
+/* ==========================================================================
+   COMPONENT 1: HEADER & STUDENT METADATA
+   ========================================================================== */
+
+.ws-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--ws-primary);
+  break-inside: avoid;
+}
+
+.ws-header-main {
+  flex: 1 1 auto;
+}
+
+.ws-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+
+.ws-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--ws-radius-pill);
+  font-family: var(--ws-font-display);
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--ws-primary-soft);
+  color: var(--ws-primary);
+  border: 1px solid var(--ws-primary-border);
+}
+
+.ws-badge--accent {
+  background: var(--ws-accent-soft);
+  color: var(--ws-accent);
+  border-color: var(--ws-border);
+}
+
+.ws-badge--neutral {
+  background: var(--ws-surface-alt);
+  color: var(--ws-ink-muted);
+  border-color: var(--ws-border);
+}
+
+.ws-title {
+  margin: 0 0 3px 0;
+  font-family: var(--ws-font-display);
+  font-size: var(--ws-size-title);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ws-ink);
+}
+
+.ws-subtitle {
+  margin: 0;
+  font-size: 9.2pt;
+  color: var(--ws-ink-muted);
+}
+
+.ws-meta-box {
+  flex: 0 0 64mm;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 7px 9px;
+  background: var(--ws-surface-alt);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  font-size: 8.5pt;
+}
+
+.ws-meta-field {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.ws-meta-label {
+  font-weight: 700;
+  color: var(--ws-ink-muted);
+  white-space: nowrap;
+}
+
+.ws-meta-line {
+  flex: 1;
+  border-bottom: 1px solid var(--ws-line-color);
+  min-height: 11px;
+}
+
+/* ==========================================================================
+   COMPONENT 2: GRAMMAR / CONCEPT ANCHOR CARD
+   ========================================================================== */
+
+.ws-anchor-box {
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  background: var(--ws-primary-soft);
+  border: 1px solid var(--ws-primary-border);
+  border-inline-start: 4px solid var(--ws-primary);
+  border-radius: var(--ws-radius-md);
+  break-inside: avoid;
+}
+
+.ws-anchor-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 6px 0;
+  font-family: var(--ws-font-display);
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--ws-primary);
+}
+
+.ws-formula-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+  margin: 5px 0;
+}
+
+.ws-pill {
+  display: inline-block;
+  padding: 2px 8px;
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-primary-border);
+  border-radius: var(--ws-radius-sm);
+  font-weight: 700;
+  font-size: 9pt;
+  color: var(--ws-ink);
+}
+
+.ws-pill--highlight {
+  background: var(--ws-accent-soft);
+  border-color: var(--ws-accent);
+  color: var(--ws-accent);
+}
+
+.ws-compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.ws-compare-card {
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-sm);
+  padding: 7px 9px;
+  font-size: 9.2pt;
+}
+
+.ws-compare-card h4 {
+  margin: 0 0 4px 0;
+  font-family: var(--ws-font-display);
+  font-size: 9.5pt;
+  color: var(--ws-primary);
+}
+
+/* ==========================================================================
+   COMPONENT 3 & 4: SECTION HEADER & MODEL EXAMPLE
+   ========================================================================== */
+
+.ws-section {
+  margin-bottom: 13px;
+}
+
+.ws-section-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 7px;
+  break-after: avoid;
+  page-break-after: avoid;
+  break-inside: avoid;
+}
+
+.ws-step-num {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-primary);
+  color: #FFFFFF;
+  font-family: var(--ws-font-display);
+  font-size: 9.5pt;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+[data-print="ink-saver"] .ws-step-num,
+[data-theme="ink-saver-pro"] .ws-step-num {
+  background: #FFFFFF;
+  color: var(--ws-ink);
+  border: 1.5px solid var(--ws-ink);
+}
+
+.ws-section-title-wrap {
+  flex: 1;
+}
+
+.ws-section-title {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--ws-font-display);
+  font-size: var(--ws-size-h2);
+  font-weight: 700;
+  color: var(--ws-ink);
+}
+
+.ws-instruction {
+  margin: 2px 0 0 0;
+  font-size: 9.3pt;
+  color: var(--ws-ink-muted);
+}
+
+.ws-points {
+  flex: 0 0 auto;
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--ws-ink-muted);
+  padding: 2px 7px;
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-pill);
+  background: var(--ws-surface-alt);
+}
+
+.ws-icon {
+  width: 14px;
+  height: 14px;
+  stroke: var(--ws-primary);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.ws-example {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  padding: 5px 9px;
+  margin-bottom: 7px;
+  background: var(--ws-accent-soft);
+  border: 1px dashed var(--ws-accent);
+  border-radius: var(--ws-radius-sm);
+  font-size: 9.4pt;
+  break-inside: avoid;
+}
+
+.ws-example-tag {
+  font-family: var(--ws-font-display);
+  font-size: 7.5pt;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ws-accent);
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   COMPONENT 5: WORD BANK
+   ========================================================================== */
+
+.ws-word-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 10px;
+  margin-bottom: 9px;
+  background: var(--ws-surface-alt);
+  border: 1px dashed var(--ws-border-strong);
+  border-radius: var(--ws-radius-md);
+  break-inside: avoid;
+}
+
+.ws-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2.5px 9px;
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-pill);
+  font-size: 9.3pt;
+  font-weight: 600;
+  color: var(--ws-ink);
+}
+
+.ws-chip::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--ws-border-strong);
+  border-radius: 2px;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   COMPONENT 6: CLOZE / GAP-FILL
+   ========================================================================== */
+
+.ws-cloze-list {
+  margin: 0;
+  padding-inline-start: 18px;
+}
+
+.ws-cloze-list li {
+  margin-bottom: 6px;
+  line-height: 1.95;
+  break-inside: avoid;
+}
+
+.ws-cloze-paragraph {
+  line-height: 2.05;
+  padding: 9px 11px;
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  break-inside: avoid;
+}
+
+.blank {
+  display: inline-block;
+  min-width: 24mm;
+  border-bottom: 1.1px solid var(--ws-line-color);
+  margin: 0 2px;
+  text-align: center;
+  color: var(--ws-primary);
+  font-weight: 700;
+}
+
+.blank--sm { min-width: 15mm; }
+.blank--lg { min-width: 38mm; }
+.blank--full { width: 100%; display: block; height: var(--ws-line-height-mm); }
+
+.cue {
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: var(--ws-ink-muted);
+  margin-inline-start: 2px;
+}
+
+/* ==========================================================================
+   COMPONENT 7: TWO-COLUMN MATCHING
+   ========================================================================== */
+
+.ws-match-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 18px;
+  break-inside: avoid;
+}
+
+.ws-match-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ws-match-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 8px;
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-surface);
+  font-size: 9.5pt;
+  break-inside: avoid;
+}
+
+.ws-match-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1.4px solid var(--ws-primary);
+  background: var(--ws-surface);
+  flex-shrink: 0;
+}
+
+.ws-answer-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+  padding: 5px 9px;
+  background: var(--ws-surface-alt);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-sm);
+  font-size: 9pt;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   COMPONENT 8: MULTIPLE CHOICE MATRIX
+   ========================================================================== */
+
+.ws-mcq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 14px;
+}
+
+.ws-mcq-grid--1col {
+  grid-template-columns: 1fr;
+}
+
+.ws-mcq-item {
+  padding: 7px 9px;
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-sm);
+  background: var(--ws-surface);
+  break-inside: avoid;
+}
+
+.ws-mcq-stem {
+  margin: 0 0 5px 0;
+  font-weight: 600;
+  font-size: 9.6pt;
+}
+
+.ws-mcq-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 8px;
+  font-size: 9.2pt;
+}
+
+.ws-opt {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ws-bubble {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 1.2px solid var(--ws-line-color);
+  font-size: 7.5pt;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   COMPONENT 9: VISUAL VOCABULARY GRID
+   ========================================================================== */
+
+.ws-vocab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.ws-vocab-grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.ws-vocab-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  background: var(--ws-surface);
+  text-align: center;
+  break-inside: avoid;
+}
+
+.ws-vocab-visual {
+  width: 100%;
+  height: 22mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ws-surface-alt);
+  border-radius: var(--ws-radius-sm);
+  margin-bottom: 6px;
+}
+
+/* ==========================================================================
+   COMPONENT 10: EDITORIAL READING & GLOSSARY SPLIT
+   ========================================================================== */
+
+.ws-reading-split {
+  display: grid;
+  grid-template-columns: 2.35fr 1fr;
+  gap: 10px;
+  align-items: start;
+}
+
+.ws-reading-box {
+  padding: 11px 13px;
+  background: var(--ws-surface);
+  border: 1px solid var(--ws-border);
+  border-top: 3px solid var(--ws-primary);
+  border-radius: var(--ws-radius-md);
+  line-height: 1.58;
+}
+
+.ws-reading-box p {
+  margin: 0 0 7px 0;
+}
+
+.ws-reading-box p:last-child {
+  margin-bottom: 0;
+}
+
+.ws-glossary-box {
+  padding: 9px 10px;
+  background: var(--ws-surface-alt);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  font-size: 8.6pt;
+  break-inside: avoid;
+}
+
+.ws-glossary-box h4 {
+  margin: 0 0 6px 0;
+  font-family: var(--ws-font-display);
+  font-size: 9pt;
+  color: var(--ws-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ==========================================================================
+   COMPONENT 11 & 15: TABLES, INTERVIEW GRIDS & GRAPHIC ORGANIZERS
+   ========================================================================== */
+
+.ws-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9.4pt;
+}
+
+.ws-table th, .ws-table td {
+  border: 1px solid var(--ws-border);
+  padding: 6px 8px;
+  text-align: start;
+  vertical-align: top;
+}
+
+.ws-table th {
+  background: var(--ws-primary-soft);
+  color: var(--ws-primary);
+  font-family: var(--ws-font-display);
+  font-weight: 700;
+  font-size: 8.8pt;
+}
+
+.ws-table tr {
+  break-inside: avoid;
+}
+
+.ws-frayer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1.5px solid var(--ws-primary);
+  border-radius: var(--ws-radius-md);
+  overflow: hidden;
+  position: relative;
+  break-inside: avoid;
+}
+
+.ws-frayer-cell {
+  min-height: 36mm;
+  padding: 8px 10px;
+  border: 0.5px solid var(--ws-border);
+}
+
+.ws-frayer-cell h4 {
+  margin: 0 0 4px 0;
+  font-family: var(--ws-font-display);
+  font-size: 9pt;
+  color: var(--ws-primary);
+}
+
+/* ==========================================================================
+   COMPONENT 12: WRITING LINES (ADULT & KIDS 3-LINE GUIDE)
+   ========================================================================== */
+
+.ws-writing-lines {
+  display: flex;
+  flex-direction: column;
+}
+
+.ws-writing-line {
+  height: var(--ws-line-height-mm);
+  border-bottom: 0.75pt solid var(--ws-line-color);
+  break-inside: avoid;
+}
+
+.ws-kids-line {
+  position: relative;
+  height: var(--ws-line-height-mm);
+  margin-bottom: 4mm;
+  border-top: 0.6pt solid var(--ws-line-color);
+  border-bottom: 0.85pt solid var(--ws-line-color);
+  break-inside: avoid;
+}
+
+.ws-kids-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  border-top: 0.5pt dashed var(--ws-midline-color);
+}
+
+/* ==========================================================================
+   COMPONENT 13 & 14: CUT-OUT CARDS & BOARD GAME
+   ========================================================================== */
+
+.ws-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.ws-cut-card {
+  padding: 9px 11px;
+  border: 1.2pt dashed var(--ws-border-strong);
+  border-radius: var(--ws-radius-md);
+  background: var(--ws-surface);
+  break-inside: avoid;
+}
+
+.ws-board-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.ws-board-tile {
+  min-height: 30mm;
+  padding: 7px;
+  border: 1.2px solid var(--ws-primary-border);
+  border-radius: var(--ws-radius-md);
+  background: var(--ws-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  break-inside: avoid;
+}
+
+.ws-board-tile--special {
+  background: var(--ws-primary-soft);
+  border-color: var(--ws-primary);
+}
+
+/* ==========================================================================
+   COMPONENT 16: RUBRIC, CHALLENGE BOX, FOOTER & ANSWER KEY
+   ========================================================================== */
+
+.ws-bottom-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+  break-inside: avoid;
+}
+
+.ws-rubric, .ws-challenge {
+  padding: 8px 10px;
+  border-radius: var(--ws-radius-md);
+  font-size: 8.8pt;
+  break-inside: avoid;
+}
+
+.ws-rubric {
+  background: var(--ws-surface-alt);
+  border: 1px solid var(--ws-border);
+}
+
+.ws-challenge {
+  background: var(--ws-accent-soft);
+  border: 1px solid var(--ws-accent);
+}
+
+.ws-rubric h4, .ws-challenge h4 {
+  margin: 0 0 5px 0;
+  font-family: var(--ws-font-display);
+  font-size: 9pt;
+  color: var(--ws-ink);
+}
+
+.ws-check-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ws-check-list li::before {
+  content: "☐ ";
+  color: var(--ws-primary);
+  font-weight: 700;
+}
+
+.ws-footer {
+  margin-top: 12px;
+  padding-top: 6px;
+  border-top: 1px solid var(--ws-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 7.8pt;
+  color: var(--ws-ink-subtle);
+}
+
+.ws-answer-key {
+  break-before: page;
+  page-break-before: always;
+}
+
+.ws-key-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.ws-key-card {
+  padding: 9px 11px;
+  background: var(--ws-surface-alt);
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius-md);
+  font-size: 9.2pt;
+  break-inside: avoid;
+}
+
+.ws-key-card h3 {
+  margin: 0 0 5px 0;
+  font-family: var(--ws-font-display);
+  font-size: 10pt;
+  color: var(--ws-primary);
+}

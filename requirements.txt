@@ -1,0 +1,4 @@
+# Optional packages for PNG preview rendering and automated print/ink QA in scripts/render_worksheet.py
+# Vector PDF generation itself uses locally installed Chrome or Edge with zero Python dependencies.
+pymupdf>=1.24.0
+Pillow>=10.0.0
